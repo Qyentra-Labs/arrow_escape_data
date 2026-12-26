@@ -6,7 +6,7 @@
 This repository must stay public: the game downloads from `raw.githubusercontent.com` without signing in.
 
 Manifest URL:
-`https://raw.githubusercontent.com/sapanzaveri/QyentraLabsConfiguration/main/arrow-escape-content/manifest.json`
+`https://raw.githubusercontent.com/Qyentra-Labs/arrow_escape_data/main/manifest.json`
 
 ## Publishing new levels
 
