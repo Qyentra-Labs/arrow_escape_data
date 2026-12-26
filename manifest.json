@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 2,
+  "contentVersion": "3.3.0",
+  "minimumAppVersionCode": 1,
+  "publishedAt": "2026-12-26",
+  "levelCount": 100,
+  "levelPackUrl": "https://raw.githubusercontent.com/sapanzaveri/QyentraLabsConfiguration/main/arrow-escape-content/levels/levels-v3.3.0.json",
+  "sha256": "cf39d261157de732f72da245717b9daaae1c5771a76e67ee2f53b5f5328c5ac6"
+}
